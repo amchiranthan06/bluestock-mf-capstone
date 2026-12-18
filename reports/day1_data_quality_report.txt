@@ -1,0 +1,84 @@
+================================================================================
+DAY 1: DATASET INGESTION & ANOMALY INSPECTION
+================================================================================
+
+[01_fund_master.csv]
+  Shape: 40 rows x 15 columns
+  Columns: amfi_code, fund_house, scheme_name, category, sub_category, plan, launch_date, benchmark, expense_ratio_pct, exit_load_pct, min_sip_amount, min_lumpsum_amount, fund_manager, risk_category, sebi_category_code
+  Nulls (>0): None
+  Exact duplicates: 0
+
+[02_nav_history.csv]
+  Shape: 46000 rows x 3 columns
+  Columns: amfi_code, date, nav
+  Nulls (>0): None
+  Exact duplicates: 0
+
+[03_aum_by_fund_house.csv]
+  Shape: 90 rows x 5 columns
+  Columns: date, fund_house, aum_lakh_crore, aum_crore, num_schemes
+  Nulls (>0): None
+  Exact duplicates: 0
+
+[04_monthly_sip_inflows.csv]
+  Shape: 48 rows x 6 columns
+  Columns: month, sip_inflow_crore, active_sip_accounts_crore, new_sip_accounts_lakh, sip_aum_lakh_crore, yoy_growth_pct
+  Nulls (>0): {'yoy_growth_pct': 12}
+  Exact duplicates: 0
+
+[05_category_inflows.csv]
+  Shape: 144 rows x 3 columns
+  Columns: month, category, net_inflow_crore
+  Nulls (>0): None
+  Exact duplicates: 0
+
+[06_industry_folio_count.csv]
+  Shape: 21 rows x 6 columns
+  Columns: month, total_folios_crore, equity_folios_crore, debt_folios_crore, hybrid_folios_crore, others_folios_crore
+  Nulls (>0): None
+  Exact duplicates: 0
+
+[07_scheme_performance.csv]
+  Shape: 40 rows x 19 columns
+  Columns: amfi_code, scheme_name, fund_house, category, plan, return_1yr_pct, return_3yr_pct, return_5yr_pct, benchmark_3yr_pct, alpha, beta, sharpe_ratio, sortino_ratio, std_dev_ann_pct, max_drawdown_pct, aum_crore, expense_ratio_pct, morningstar_rating, risk_grade
+  Nulls (>0): None
+  Exact duplicates: 0
+
+[08_investor_transactions.csv]
+  Shape: 32778 rows x 13 columns
+  Columns: investor_id, transaction_date, amfi_code, transaction_type, amount_inr, state, city, city_tier, age_group, gender, annual_income_lakh, payment_mode, kyc_status
+  Nulls (>0): None
+  Exact duplicates: 0
+
+[09_portfolio_holdings.csv]
+  Shape: 322 rows x 8 columns
+  Columns: amfi_code, stock_symbol, stock_name, sector, weight_pct, market_value_cr, current_price_inr, portfolio_date
+  Nulls (>0): None
+  Exact duplicates: 0
+
+[10_benchmark_indices.csv]
+  Shape: 8050 rows x 3 columns
+  Columns: date, index_name, close_value
+  Nulls (>0): None
+  Exact duplicates: 0
+
+================================================================================
+FUND MASTER EXPLORATION (01_fund_master.csv)
+================================================================================
+Unique fund_house (10): ['Aditya Birla Sun Life MF', 'Axis Mutual Fund', 'DSP Mutual Fund', 'HDFC Mutual Fund', 'ICICI Prudential MF', 'Kotak Mahindra MF', 'Mirae Asset MF', 'Nippon India MF', 'SBI Mutual Fund', 'UTI Mutual Fund']
+Unique category (2): ['Debt', 'Equity']
+Unique sub_category (12): ['ELSS', 'Flexi Cap', 'Gilt', 'Index', 'Index/ETF', 'Large & Mid Cap', 'Large Cap', 'Liquid', 'Mid Cap', 'Short Duration', 'Small Cap', 'Value']
+Unique plan (2): ['Direct', 'Regular']
+Unique risk_category (5): ['High', 'Low', 'Moderate', 'Moderately High', 'Very High']
+Unique sebi_category_code (9): ['DC01', 'DC02', 'EC01', 'EC02', 'EC03', 'EC04', 'EC05', 'EC06', 'EI01']
+AMFI code lengths: {6: 40}, sample: ['119551', '119552', '119598', '119599', '119120']
+
+================================================================================
+AMFI CODE VALIDATION & DATA QUALITY SUMMARY
+================================================================================
+Total schemes in 01_fund_master.csv : 40
+Total schemes in 02_nav_history.csv : 40
+Codes in fund_master missing from nav_history: None (100% match)
+Codes in nav_history missing from fund_master: None (100% match)
+Non-positive NAV rows (<= 0) in 02_nav_history.csv: 0
+NAV date range: 2022-01-03 to 2026-05-29
