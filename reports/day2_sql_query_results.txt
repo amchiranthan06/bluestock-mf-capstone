@@ -1,0 +1,229 @@
+
+================================================================================
+Q1: Top 5 funds by AUM (scheme-level AUM in Rs. crore) (rows: 5)
+================================================================================
+amfi_code                                           scheme_name        fund_house category    sub_category    plan  aum_crore  return_3yr_pct  sharpe_ratio
+   148568 Mirae Asset Emerging Bluechip Fund - Regular - Growth    Mirae Asset MF   Equity Large & Mid Cap Regular    49046.0           14.56          0.91
+   120842         Kotak Emerging Equity Fund - Regular - Growth Kotak Mahindra MF   Equity         Mid Cap Regular    47469.0           18.23          0.96
+   118634        Nippon India Small Cap Fund - Regular - Growth   Nippon India MF   Equity       Small Cap Regular    43630.0           20.15          0.81
+   149322            DSP Top 100 Equity Fund - Regular - Growth   DSP Mutual Fund   Equity       Large Cap Regular    41828.0           12.82          0.92
+   102886                   UTI Mid Cap Fund - Regular - Growth   UTI Mutual Fund   Equity         Mid Cap Regular    41728.0           15.61          0.82
+
+================================================================================
+Q2: Average NAV per month across all schemes (with year-month ordering) (rows: 53)
+================================================================================
+year_month  active_schemes  avg_nav  avg_daily_return_pct
+   2022-01              40   207.06                0.0356
+   2022-02              40   207.72                0.0496
+   2022-03              40   209.69                0.0242
+   2022-04              40   211.83                0.0877
+   2022-05              40   212.73               -0.0119
+   2022-06              40   213.86                0.0654
+   2022-07              40   213.96                0.0508
+   2022-08              40   215.68                0.0777
+   2022-09              40   218.49                0.0625
+   2022-10              40   219.53                0.0932
+   2022-11              40   223.47                0.0976
+   2022-12              40   226.76                0.1471
+   2023-01              40   230.67                0.0883
+   2023-02              40   233.85                0.1111
+   2023-03              40   238.01                0.0878
+   2023-04              40   240.61                0.0469
+   2023-05              40   241.89                0.0268
+   2023-06              40   244.61                0.0697
+   2023-07              40   245.78                0.0524
+   2023-08              40   247.73                0.1050
+   2023-09              40   251.83                0.0713
+   2023-10              40   255.61                0.0464
+   2023-11              40   258.35                0.0478
+   2023-12              40   262.02                0.0621
+   2024-01              40   264.62                0.0103
+   2024-02              40   266.33                0.0720
+   2024-03              40   269.60                0.0867
+   2024-04              40   271.30                0.0488
+   2024-05              40   273.45                0.0354
+   2024-06              40   275.47                0.0676
+   2024-07              40   279.02                0.0433
+   2024-08              40   279.74                0.0773
+   2024-09              40   281.02                0.0497
+   2024-10              40   282.13                0.0805
+   2024-11              40   285.24                0.0354
+   2024-12              40   285.27               -0.0180
+   2025-01              40   288.04                0.1173
+   2025-02              40   291.74                0.1012
+   2025-03              40   296.16                0.0653
+   2025-04              40   299.41                0.0142
+   2025-05              40   303.94                0.0812
+   2025-06              40   306.88                0.0645
+   2025-07              40   309.73                0.0246
+   2025-08              40   313.18                0.0729
+   2025-09              40   316.13                0.0294
+   2025-10              40   321.45                0.0905
+   2025-11              40   325.68                0.1341
+   2025-12              40   331.73                0.0380
+   2026-01              40   337.12                0.0352
+   2026-02              40   342.08                0.0959
+   2026-03              40   347.19                0.0785
+   2026-04              40   355.03                0.0754
+   2026-05              40   357.04                0.0592
+
+================================================================================
+Q3: Monthly SIP inflow and YoY growth % (rows: 48)
+================================================================================
+  month  sip_inflow_crore  active_sip_accounts_crore  new_sip_accounts_lakh  sip_aum_lakh_crore  yoy_growth_pct
+2022-01             11517                       4.91                   9.10                4.80             NaN
+2022-02             11438                       4.93                   8.20                4.85             NaN
+2022-03             12328                       5.09                  10.50                5.01             NaN
+2022-04             11863                       5.48                   9.52                5.12             NaN
+2022-05             12286                       5.55                   8.10                5.15             NaN
+2022-06             12276                       5.60                   7.50                5.18             NaN
+2022-07             12140                       5.65                   9.21                5.25             NaN
+2022-08             12694                       5.71                   8.90                5.31             NaN
+2022-09             12976                       5.80                   9.40                5.41             NaN
+2022-10             13040                       5.93                   9.52                5.55             NaN
+2022-11             13306                       6.00                   8.80                5.62             NaN
+2022-12             13573                       6.05                   7.60                5.70             NaN
+2023-01             13856                       6.13                   9.10                5.82           20.31
+2023-02             13687                       6.19                   8.20                5.88           19.66
+2023-03             14276                       6.32                  10.00                6.01           15.80
+2023-04             14749                       6.41                   9.25                6.15           24.33
+2023-05             14749                       6.50                   8.70                6.22           20.05
+2023-06             14734                       6.55                   7.90                6.30           20.02
+2023-07             15245                       6.65                   9.80                6.45           25.58
+2023-08             15814                       6.73                   9.10                6.58           24.58
+2023-09             16042                       6.82                  10.20                6.72           23.63
+2023-10             16928                       6.91                   9.50                6.90           29.82
+2023-11             17073                       7.00                   8.80                7.05           28.31
+2023-12             17610                       7.10                   8.40                7.18           29.74
+2024-01             18838                       7.20                   9.60                7.35           35.96
+2024-02             19187                       7.30                   8.50                7.52           40.18
+2024-03             20371                       7.40                   9.00                7.71           42.69
+2024-04             20371                       7.60                   9.40                7.90           38.12
+2024-05             21262                       7.78                   8.90                8.15           44.16
+2024-06             21262                       7.90                   8.20                8.35           44.31
+2024-07             23332                       8.00                  10.00                8.56           53.05
+2024-08             23547                       8.11                   9.80                8.78           48.90
+2024-09             24509                       8.22                   9.20                8.98           52.78
+2024-10             25323                       8.30                   9.55                9.22           49.59
+2024-11             25320                       8.40                   9.10                9.45           48.30
+2024-12             26459                       8.50                   9.30                9.70           50.25
+2025-01             26400                       8.22                   9.10               13.00           40.14
+2025-02             25999                       8.30                   8.60               13.18           35.50
+2025-03             25926                       8.11                   7.80               13.35           27.27
+2025-04             26632                       8.38                  46.00               13.55           30.73
+2025-05             26688                       8.50                   9.20               13.72           25.52
+2025-06             27274                       8.62                   9.50               13.88           28.28
+2025-07             28464                       8.75                  10.20               14.05           22.00
+2025-08             28265                       8.85                   9.80               15.18           20.04
+2025-09             29361                       9.00                  10.50               15.38           19.80
+2025-10             29529                       9.10                   9.45               15.55           16.61
+2025-11             30200                       9.20                   9.10               15.72           19.27
+2025-12             31002                       9.35                   9.80               15.90           17.17
+
+================================================================================
+Q4: Investor transactions summary by state (rows: 12)
+================================================================================
+         state  total_transactions  unique_investors  total_amount_inr  avg_amount_inr
+        Punjab                2965               441         315780459       106502.68
+    Tamil Nadu                2806               425         315177237       112322.61
+Madhya Pradesh                2931               441         308312493       105190.21
+     Rajasthan                2577               413         298645822       115888.95
+       Gujarat                2780               433         298358940       107323.36
+   West Bengal                2748               422         297182514       108145.02
+     Telangana                2718               410         290219284       106776.78
+         Delhi                2677               421         289633404       108193.28
+ Uttar Pradesh                2695               422         285368873       105888.26
+       Haryana                2736               400         279634354       102205.54
+     Karnataka                2621               387         273753570       104446.23
+   Maharashtra                2524               385         269513480       106780.30
+
+================================================================================
+Q5: Funds with expense ratio < 1% (ordered by 3-year return descending) (rows: 14)
+================================================================================
+amfi_code                                          scheme_name               fund_house   sub_category    plan  expense_ratio_pct  return_3yr_pct  sharpe_ratio
+   118636 Nippon India Gilt Securities Fund - Regular - Growth          Nippon India MF           Gilt Regular               0.55            5.31          1.33
+   100025         HDFC Short Term Debt Fund - Regular - Growth         HDFC Mutual Fund Short Duration Regular               0.56            7.37          1.84
+   120844                 Kotak Liquid Fund - Regular - Growth        Kotak Mahindra MF         Liquid Regular               0.60            6.18          6.18
+   119552             SBI Bluechip Fund - Direct Plan - Growth          SBI Mutual Fund      Large Cap  Direct               0.66           11.30          0.81
+   119599            SBI Small Cap Fund - Direct Plan - Growth          SBI Mutual Fund      Small Cap  Direct               0.72           23.14          0.93
+   118633        Nippon India Large Cap Fund - Direct - Growth          Nippon India MF      Large Cap  Direct               0.72           12.33          0.88
+   120507             ICICI Pru Liquid Fund - Regular - Growth      ICICI Prudential MF         Liquid Regular               0.74            7.68          7.68
+   119093                 Axis Bluechip Fund - Direct - Growth         Axis Mutual Fund      Large Cap  Direct               0.75           12.14          0.87
+   119120         SBI Magnum Gilt Fund - Regular Plan - Growth          SBI Mutual Fund           Gilt Regular               0.77            6.07          1.52
+   125498    HDFC Mid-Cap Opportunities Fund - Direct - Growth         HDFC Mutual Fund        Mid Cap  Direct               0.78           15.29          0.80
+   101208                  ABSL Liquid Fund - Regular - Growth Aditya Birla Sun Life MF         Liquid Regular               0.79            5.14          5.14
+   120504            ICICI Pru Bluechip Fund - Direct - Growth      ICICI Prudential MF      Large Cap  Direct               0.80           14.41          1.03
+   118635                       Nippon India ETF Nifty 50 BeES          Nippon India MF      Index/ETF  Direct               0.89           11.77          0.91
+   125497             HDFC Top 100 Fund - Direct Plan - Growth         HDFC Mutual Fund      Large Cap  Direct               0.92           13.38          0.96
+
+================================================================================
+Q6: Top 5 schemes by Sharpe ratio and positive Alpha (rows: 5)
+================================================================================
+amfi_code                                  scheme_name   sub_category  return_3yr_pct  benchmark_3yr_pct  alpha  beta  sharpe_ratio  sortino_ratio
+   120507     ICICI Pru Liquid Fund - Regular - Growth         Liquid            7.68               5.83   1.85  0.26          7.68          10.37
+   120844         Kotak Liquid Fund - Regular - Growth         Liquid            6.18               4.66   1.52  0.47          6.18           9.70
+   101208          ABSL Liquid Fund - Regular - Growth         Liquid            5.14               3.96   1.18  0.43          5.14           8.76
+   100025 HDFC Short Term Debt Fund - Regular - Growth Short Duration            7.37               5.39   1.98  0.44          1.84           2.79
+   119120 SBI Magnum Gilt Fund - Regular Plan - Growth           Gilt            6.07               4.47   1.60  0.22          1.52           2.11
+
+================================================================================
+Q7: T30 vs B30 city tier transaction breakdown (rows: 6)
+================================================================================
+city_tier transaction_type  tx_count  unique_investors  total_amount_inr  avg_tx_amount_inr
+      B30          Lumpsum      2751              1265         705513303          256457.03
+      B30       Redemption      1715              1023         424507467          247526.22
+      B30              SIP      6593              1590          72304870           10966.91
+      T30          Lumpsum      5344              2495        1354308145          253425.93
+      T30       Redemption      3252              1983         820018024          252158.06
+      T30              SIP     13123              3172         144928621           11043.86
+
+================================================================================
+Q8: Latest quarterly AUM by fund house (top 10 AMCs) (rows: 10)
+================================================================================
+              fund_house quarter_end_date  aum_lakh_crore  aum_crore  num_schemes
+         SBI Mutual Fund       2025-12-31           12.50    1250000          186
+     ICICI Prudential MF       2025-12-31           10.74    1074000          216
+        HDFC Mutual Fund       2025-12-31            9.30     930000          195
+         Nippon India MF       2025-12-31            7.00     700000          177
+       Kotak Mahindra MF       2025-12-31            5.80     580000          168
+Aditya Birla Sun Life MF       2025-12-31            4.60     460000          199
+         UTI Mutual Fund       2025-12-31            4.10     410000          142
+        Axis Mutual Fund       2025-12-31            3.50     350000           95
+          Mirae Asset MF       2025-12-31            2.90     290000           56
+         DSP Mutual Fund       2025-12-31            2.30     230000           88
+
+================================================================================
+Q9: Top sectors by total portfolio market value across equity funds (rows: 14)
+================================================================================
+        sector  schemes_holding  unique_stocks  avg_weight_pct  total_market_value_cr
+       Banking               30              6           10.87               62840.29
+            IT               27              4           11.39               38477.11
+        Pharma               22              4           10.72               34606.10
+    Automobile               26              3            9.81               34296.97
+     Utilities               19              2           11.06               25108.63
+Infrastructure               18              2            8.73               22433.39
+          FMCG               19              2           10.91               21151.15
+       Telecom               15              1            9.71               16051.45
+        Energy               13              1            9.07               15286.54
+   Diversified               14              1           12.09               13897.79
+        Cement               12              1            8.75               11611.97
+        Paints               10              1            8.99               10612.07
+Consumer Goods                9              1           14.18                9859.70
+          NBFC               11              1           10.83                8615.46
+
+================================================================================
+Q10: Category-wise total net inflows (Rs. crore) (rows: 12)
+================================================================================
+         category  months_reported  total_net_inflow_crore  avg_monthly_inflow_crore
+           Liquid               12                451275.0                  37606.25
+Sectoral/Thematic               12                103829.0                   8652.42
+        Flexi Cap               12                 63989.0                   5332.42
+  Large & Mid Cap               12                 57752.0                   4812.67
+   Short Duration               12                 55530.0                   4627.50
+          Mid Cap               12                 55312.0                   4609.33
+        Small Cap               12                 46596.0                   3883.00
+           Hybrid               12                 38868.0                   3239.00
+        Large Cap               12                 25633.0                   2136.08
+     Value/Contra               12                 16980.0                   1415.00
+             Gilt               12                 10395.0                    866.25
+             ELSS               12                  6080.0                    506.67
