@@ -76,3 +76,12 @@ python scripts/recommender.py --risk Moderate --top 3
 streamlit run dashboard/app.py
 ```
 To build the Power BI `.pbix` file, follow [dashboard/POWERBI_BUILD_GUIDE.md](dashboard/POWERBI_BUILD_GUIDE.md).
+
+---
+
+## Bonus Challenges Completed (B1–B5)
+- **B1 — Scheduled Weekday 8 PM ETL:** [.github/workflows/daily_nav_etl.yml](.github/workflows/daily_nav_etl.yml) + `python scripts/schedule_etl.py --print-cron` (or `--run-now`)
+- **B2 — Interactive Streamlit Web App:** `streamlit run dashboard/app.py`
+- **B3 — 5-Year Monte Carlo NAV Simulation:** `python scripts/monte_carlo_sim.py` → `data/processed/monte_carlo_5yr.csv` & `reports/monte_carlo_5yr.png`
+- **B4 — Markowitz Efficient Frontier (5 Funds):** `python scripts/markowitz_frontier.py` → `data/processed/markowitz_optimal_weights.csv` & `reports/efficient_frontier.png`
+- **B5 — Automated Weekly HTML Email Report:** `python scripts/weekly_email_report.py` → `reports/weekly_performance_report.html` (pass `--send` with `SMTP_*` env vars to email)
